@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Header & Navigation -->
+  <header class="header">
+
+    <div class="logo">TravelExplorer</div>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger">
+    ☰
+    </button>
+  </header>
+
+  <main id="home">
+    <!-- Hero Section -->
+    <section class="hero">
+        
+      <div class="hero-content">
+        <h1>Discover the World</h1>
+        <p>Your journey begins with unforgettable experiences.</p>
+        <a href="#destinations" class="btn">Explore Destinations</a>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <h2>Why Choose Our App?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>Smart Planning</h3>
+          <p>Plan trips effortlessly with curated itineraries.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Best Deals</h3>
+          <p>Find affordable flights and hotels worldwide.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Trusted Guides</h3>
+          <p>Explore destinations with local insights.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+      <h2>Popular Destinations</h2>
+      <div class="destination-grid">
+        <article class="destination">
+          <img src="car pic1.jpg" alt="Paris" />
+          <h3>Paris</h3>
+          <p>The city of love, art, and timeless beauty.</p>
+        </article>
+
+        <article class="destination">
+          <img src="car2.jpg" alt="Bali" />
+          <h3>Bali</h3>
+          <p>A tropical paradise with beaches and culture.</p>
+        </article>
+
+        <article class="destination">
+          <img src="car 3.jpg" alt="New York" />
+          <h3>New York</h3>
+          <p>The city that never sleeps.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h2>Get in Touch</h2>
+      <form class="contact-form">
+        <label>
+          Name
+          <input type="text" required />
+        </label>
+
+        <label>
+          Email
+          <input type="email" required />
+        </label>
+
+        <label>
+          Message
+          <textarea rows="4" required></textarea>
+        </label>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 TravelExplorer. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const nav = document.getElementById("nav");
+
+    hamburger.addEventListener("click", () => {
+      nav.classList.toggle("open");
+    });
+  </script>
+  
+</body>
+</html>

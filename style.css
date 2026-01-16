@@ -1,0 +1,177 @@
+:root {
+  font-size: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #0d6efd;
+  color: #fff;
+  
+}
+
+.nav a {
+  margin-left: 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+ 
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+ border-radius: 55%;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  background: url("travels.jpg") center/cover no-repeat;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  color: #fff;
+  border-radius: 35%;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #d8a817;
+  color: #000;
+  text-decoration: none;
+  border-radius: 9px;
+}
+
+/* Features */
+.features {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.features-grid {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  flex: 1 1 250px;
+  padding: 1.5rem;
+  background: #f5f5f5;
+  border-radius: 6px;
+}
+
+/* Destinations */
+.destinations {
+  padding: 4rem 2rem;
+}
+
+.destination-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.destination {
+  flex: 1 1 300px;
+}
+
+.destination img {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+/* Contact */
+.contact {
+  padding: 4rem 2rem;
+  background: #f9f9f9;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    background: #0d6efd;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
